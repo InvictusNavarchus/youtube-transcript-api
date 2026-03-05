@@ -12,6 +12,6 @@
     "zod": "^4.3.6"
   },
   "devDependencies": {
-    "wrangler": "^4.4.0"
+    "wrangler": "^4.71.0"
   }
 }
