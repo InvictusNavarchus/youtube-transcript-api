@@ -5,12 +5,12 @@
     "": {
       "name": "youtube-transcript-api",
       "dependencies": {
+        "youtube-transcript-edge": "git+https://github.com/farhandigital/youtube-transcript-edge.git",
         "hono": "^4.12.5",
-        "youtube-transcript-plus": "^1.2.0",
         "zod": "^4.3.6",
       },
       "devDependencies": {
-        "wrangler": "^4.4.0",
+        "wrangler": "^4.71.0",
       },
     },
   },
@@ -195,7 +195,7 @@
 
     "youch-core": ["youch-core@0.3.3", "", { "dependencies": { "@poppinss/exception": "^1.2.2", "error-stack-parser-es": "^1.0.5" } }, "sha512-ho7XuGjLaJ2hWHoK8yFnsUGy2Y5uDpqSTq1FkHLK4/oqKtyUU1AFbOOxY4IpC9f0fTLjwYbslUz0Po5BpD1wrA=="],
 
-    "youtube-transcript-plus": ["youtube-transcript-plus@1.2.0", "", {}, "sha512-SRjVft8V+vUulMKgakgfzC+pnFLSy4tolX7xGnSvp9juUNocikMFmUx5GlhzLDILzxYrijcYtmNqz0qyklnPmA=="],
+    "youtube-transcript-edge": ["youtube-transcript-edge@github:farhandigital/youtube-transcript-edge#9648cbd", {}, "farhandigital-youtube-transcript-edge-9648cbd", "sha512-Jyb4JywpjGGzn8Yd9d+mryl/fuuKalPmLSIA78kmsGWZOTEcqEQ/Kb692m+FszvEmmalEO9S/VudD91TFtoGug=="],
 
     "zod": ["zod@4.3.6", "", {}, "sha512-rftlrkhHZOcjDwkGlnUtZZkvaPHCsDATp4pGpuOOMDaTdDDXF91wuVDJoWoPsKX/3YPQ5fHuF3STjcYyKr+Qhg=="],
   }

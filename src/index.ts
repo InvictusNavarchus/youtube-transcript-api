@@ -1,6 +1,6 @@
 import { Hono } from 'hono'
 import { TranscriptResponseSchema, type TranscriptResponse } from './schema'
-import { fetchTranscript } from 'youtube-transcript-plus';
+import { fetchTranscript } from 'youtube-transcript-edge';
 
 const app = new Hono()
 
