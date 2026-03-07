@@ -5,8 +5,7 @@ import { fetchTranscript } from 'youtube-transcript-plus';
 const app = new Hono()
 
 async function main(videoId: string, lang?: string): Promise<TranscriptResponse> {
-  const url = `https://www.youtube.com/watch?v=${videoId}`;
-  const json = await fetchTranscript(url);
+  const json = await fetchTranscript(videoId);
   const result = TranscriptResponseSchema.safeParse(json);
   if (!result.success) {
     throw new Error('Failed to parse transcript data');
@@ -30,6 +29,7 @@ app.get('/api/transcript', async (c) => {
     const textTranscript = jsonTranscriptToText(transcript);
     return c.json({ text: textTranscript });
   } catch (error) {
+    console.error('Failed to fetch transcript:', error);
     return c.json({ error: 'Failed to fetch transcript' }, 500);
   }
 });
